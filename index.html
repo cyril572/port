@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chukwuemeka Portfolio</title>
+<style>
+  /* ===== Global ===== */
+  * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+  body { background:#222223; color:#fefefe; line-height:1.6; }
+  a { text-decoration:none; color:#b62a2d; transition: color 0.3s; }
+  a:hover { color:#d5575e; }
+  section { padding:60px 20px; max-width:1000px; margin:auto; }
+  h2 { text-align:center; margin-bottom:30px; color:#fefefe; font-size:2em; }
+
+  /* ===== Header ===== */
+  header.hero {
+    display:flex; flex-direction:column; align-items:center; gap:20px;
+    padding:80px 20px; text-align:center; background:#222223;
+  }
+  header.hero img {
+    width:150px; height:150px; border-radius:50%; object-fit:cover;
+    border:4px solid #b62a2d;
+  }
+  header.hero h1 { font-size:2.8em; color:#fefefe; }
+  header.hero p { font-size:1.2em; color:#e6a8a8; max-width:600px; }
+
+  /* ===== About ===== */
+  #about p { max-width:700px; margin:auto; font-size:1.1em; text-align:center; color:#fefefe; }
+
+  /* ===== Projects ===== */
+  .project-list { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+  .project { background:#fefefe; color:#222223; padding:20px; border-radius:12px; width:300px; 
+             box-shadow:0 6px 15px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; }
+  .project:hover { transform:translateY(-5px); box-shadow:0 10px 25px rgba(0,0,0,0.2); }
+  .project h3 { margin-bottom:10px; color:#b62a2d; }
+  .project p { margin-bottom:15px; color:#222223; }
+
+  /* ===== Skills ===== */
+  #skills ul { list-style:none; display:flex; flex-wrap:wrap; justify-content:center; gap:15px; }
+  #skills li { background:#b62a2d; color:#fefefe; padding:10px 20px; border-radius:25px; font-weight:bold; transition: transform 0.3s, background 0.3s; }
+  #skills li:hover { transform:scale(1.05); background:#d5575e; }
+
+  /* ===== Contact ===== */
+  form { display:flex; flex-direction:column; gap:15px; max-width:500px; margin:auto; }
+  input, textarea { padding:12px; border-radius:8px; border:1px solid #e6a8a8; font-size:1em; }
+  button { padding:12px; border:none; border-radius:8px; background:#b62a2d; color:#fefefe; font-size:1.1em; cursor:pointer; transition: background 0.3s; }
+  button:hover { background:#d5575e; }
+  #status { text-align:center; font-weight:bold; margin-top:10px; }
+
+  /* ===== Messages Display ===== */
+  #messages { margin-top:30px; }
+  .message { background:#e6a8a8; padding:15px; border-radius:10px; margin-bottom:10px; color:#222223; }
+  .message h4 { margin-bottom:5px; font-size:1em; color:#b62a2d; }
+
+  #projects1{
+    display: flex;
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+  }
+  .project img{
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+  }
+  #about img{
+   width: 500px;
+   margin:0% auto;
+    display: block;
+    margin-bottom: 50px;
+    border-radius: 30px;
+  }
+  .air{ 
+  border-top-left-radius: 100%;
+  border-top-right-radius: 100%;
+}
+
+
+  /* ===== Footer ===== */
+  footer { text-align:center; padding:25px; background:#222223; color:#e6a8a8; }
+
+  /* ===== Responsive ===== */
+  @media(max-width:768px){
+    .project-list { flex-direction:column; align-items:center; }
+    .project { width:90%; }
+
+    #projects1{
+    display: flex;
+    flex-direction: column;
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+  }
+  #about img{
+    width:100%;
+   
+    
+    
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- Hero Section -->
+ 
+<header class="hero">
+ 
+  <img src="WhatsApp Image 2026-03-12 at 19.34.57.jpeg" alt="Chukwuemeka Nnaemeka">
+  <h1>Hi, I'm Chukwuemeka</h1>
+  <p>Frontend Developer | Backend Enthusiast | Full-Stack Explorer. I create interactive, modern web applications.</p>
+</header>
+
+<!-- About -->
+<section id="about">
+    <img src="WhatsApp Image 2026-03-12 at 19.32.55.jpeg" alt="">
+  <h2>About Me</h2>
+  <p>I build professional websites and applications using HTML, CSS, JavaScript, React, Firebase, and Node.js. My goal is to deliver seamless user experiences that are functional and visually appealing.</p>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div id="projects1">
+
+  <div class="project-list">
+   
+    <div class="project">
+        <img src="Screenshot 2026-03-12 192637.png" alt="">
+      <h3>Barber Shop Website</h3>
+      <p>A responsive website built with HTML, CSS, JS, and Firebase backend.</p>
+      <a href="https://barber-001.netlify.app/" target="_blank">View Project</a>
+    </div>
+  </div>
+
+
+  <div class="project-list" >
+    <div class="project">
+        <img src="Screenshot 2026-02-20 084739.png" alt="">
+      <h3>E-Commerce Website</h3>
+      <p>A responsive website built with HTML, CSS, JS, and Firebase backend.</p>
+      <a href="https://sprightly-sopapillas-c32fc8.netlify.app/" target="_blank">View Project</a>
+    </div>
+  </div>
+
+   <div class="project-list" >
+    <div class="project">
+        <img src="Screenshot 2026-03-12 192943.png" alt="">
+      <h3>DEV-VISION</h3>
+      <p>A responsive website built with HTML, CSS, JS, and Firebase backend.</p>
+      <a href="https://devvisionplatform.netlify.app/" target="_blank">View Project</a>
+    </div>
+  </div>
+
+  <div class="project-list" >
+    <div class="project">
+        <img src="Screenshot 2026-03-13 011235.png" alt="">
+      <h3>Dominion City Transport Unit</h3>
+      <p>A responsive website built with HTML, CSS, JS, and Firebase backend.</p>
+      <a href="dominion-city-transport-unit.netlify.app" target="_blank">View Project</a>
+    </div>
+  </div>
+</div>
+
+
+
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li>HTML/CSS/JS</li>
+    <li>React/Firebase</li>
+    <li>Node.js/Express.js</li>
+    <li>Responsive Design</li>
+  </ul>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form id="contactForm">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p id="status"></p>
+  <div id="messages">
+    <h3 style="text-align:center; margin-bottom:15px;">Messages Received</h3>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Chukwuemeka Nnaemeka. All Rights Reserved.</p>
+</footer>
+
+<!-- Firebase -->
+<!-- <script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.6.0/firebase-app.js";
+  import { getFirestore, collection, addDoc, query, onSnapshot, orderBy } from "https://www.gstatic.com/firebasejs/10.6.0/firebase-firestore.js";
+
+  const firebaseConfig = {
+       apiKey: "AIzaSyAjPnE3Km8yo_57t6kpUc7Jj9TtXqeBKew",
+  authDomain: "website-53417.firebaseapp.com",
+  projectId: "website-53417",
+  storageBucket: "website-53417.firebasestorage.app",
+  messagingSenderId: "1049856174962",
+  appId: "1:1049856174962:web:1817fdba2bbbae9c6a8beb",
+  measurementId: "G-QFJHJHLHC4"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+  const messagesCol = collection(db, "messages");
+
+  const form = document.getElementById("contactForm");
+  const status = document.getElementById("status");
+  const messagesDiv = document.getElementById("messages");
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const data = {
+      name: form.name.value,
+      email: form.email.value,
+      message: form.message.value,
+      timestamp: new Date()
+    };
+    try {
+      await addDoc(messagesCol, data);
+      status.textContent = "Message sent successfully!";
+      status.style.color = "#b62a2d";
+      form.reset();
+    } catch (err) {
+      console.error(err);
+      status.textContent = "Failed to send message!";
+      status.style.color = "#d5575e";
+    }
+  });
+
+  const q = query(messagesCol, orderBy("timestamp","desc"));
+  onSnapshot(q, (snapshot)=>{
+    messagesDiv.innerHTML = '<h3 style="text-align:center; margin-bottom:15px;">Messages Received</h3>';
+    snapshot.forEach(doc=>{
+      const msg = doc.data();
+      const div = document.createElement("div");
+      div.classList.add("message");
+      div.innerHTML = `<h4>${msg.name} (${msg.email})</h4><p>${msg.message}</p>`;
+      messagesDiv.appendChild(div);
+    });
+  });
+</script> -->
+
+<script type="module">
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.6.0/firebase-app.js";
+
+import {
+getFirestore,
+collection,
+addDoc,
+onSnapshot,
+deleteDoc,
+doc,
+query,
+orderBy
+}
+from "https://www.gstatic.com/firebasejs/10.6.0/firebase-firestore.js";
+
+
+const firebaseConfig = {
+    apiKey: "AIzaSyAjPnE3Km8yo_57t6kpUc7Jj9TtXqeBKew",
+  authDomain: "website-53417.firebaseapp.com",
+  projectId: "website-53417",
+  storageBucket: "website-53417.firebasestorage.app",
+  messagingSenderId: "1049856174962",
+  appId: "1:1049856174962:web:1817fdba2bbbae9c6a8beb",
+  measurementId: "G-QFJHJHLHC4"
+};
+
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+const messagesRef = collection(db,"messages");
+
+const form = document.getElementById("contactForm");
+const status = document.getElementById("status");
+const messagesDiv = document.getElementById("messages");
+
+
+form.addEventListener("submit", async (e)=>{
+
+e.preventDefault();
+
+const data = {
+name:form.name.value,
+email:form.email.value,
+message:form.message.value,
+createdAt:new Date()
+};
+
+await addDoc(messagesRef,data);
+
+status.innerText="Message Sent";
+form.reset();
+
+});
+
+
+const q = query(messagesRef,orderBy("createdAt","desc"));
+
+onSnapshot(q,(snapshot)=>{
+
+messagesDiv.innerHTML="";
+
+snapshot.forEach((document)=>{
+
+const msg = document.data();
+const id = document.id;
+
+const div = document.createElement("div");
+
+div.innerHTML=`
+<strong>${msg.name}</strong>
+<p>${msg.message}</p>
+<button onclick="deleteMessage('${id}')">Delete</button>
+`;
+
+messagesDiv.appendChild(div);
+
+});
+
+});
+
+
+window.deleteMessage = async function(id){
+
+await deleteDoc(doc(db,"messages",id));
+
+};
+
+</script>
+</body>
+</html>
